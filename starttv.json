@@ -735,7 +735,7 @@
     "ActualChannelID": "1260000002",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057075/57ae0b6fa2b64281984574d406f9a696/index.mpd",
-    "license_key": "786fe347f558460398b9e42e1db50000:d630fb6469c3457e9d7c4bb863e1fef1,8a12fe45ecf95c30592d5f6ec3211787:69c7f1919e215f9f8303c4cfc82b9d5e,ae22ab6272975c4c16342e591a13d24d:b1350fb1a5535ff4193332200b4c6f8f",
+    "license_key": "786fe347f558460398b9e42e1db50000:d630fb6469c3457e9d7c4bb863e1fef1",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7429/567429-h",
     "group": "Entertainment"
   },
@@ -745,7 +745,7 @@
     "ActualChannelID": "1260000004",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057042/65edc0359d4b49f7a42d06d4dfe8457b/index.mpd",
-    "license_key": "9227f0ab5de8db342bfc41f1bc06a919:9f8e6544d204c3458b9e5b7559415298,5f1a41f1f8c04e209dfcdfff2fdc0000:e0a5f3aa6afe414b902d6b729dd9b11b,81a33a3d190db2da3fef4b4a5b879c98:c98811ac5d1496b293ccb6f4d0b4e179",
+    "license_key": "5f1a41f1f8c04e209dfcdfff2fdc0000:e0a5f3aa6afe414b902d6b729dd9b11b",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7424/567424-h",
     "group": "Entertainment"
   },
@@ -755,7 +755,7 @@
     "ActualChannelID": "1260000006",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057063/03a27d0f3ce347f0a3b4af1f6e62d4cc/index.mpd",
-    "license_key": "d6f3297079439c5ff50ccc6f6c77debb:ca6ecc4876130f27bf99c9da5469991c,9d300f38d30d4829b2e525a037560000:706572c4aac0420f90a778e22116b320,60ec57d3a3fa2c4591bb32c1a02f0162:1eed117402c4d5672b6a9975157ea990",
+    "license_key": "9d300f38d30d4829b2e525a037560000:706572c4aac0420f90a778e22116b320",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/5868/595868-h",
     "group": "Entertainment"
   },
@@ -765,7 +765,7 @@
     "ActualChannelID": "1260000008",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057036/9b002b1b2a3748b7a80a8512aef0bb8d/index.mpd",
-    "license_key": "89670c9da11859de0bf5880a685f1eee:cc137704f301f93acb069fea7ca8e8ff,18b7ece05d094614a3839978b9330000:267ba7674fbd4076bbf797eaa1dd16d0,c0803cd5ffa52f7315c4e60942fe3d35:db86cd689130f59c024f3048914bdee0",
+    "license_key": "18b7ece05d094614a3839978b9330000:267ba7674fbd4076bbf797eaa1dd16d0",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7421/567421-h",
     "group": "Movies"
   },
@@ -775,7 +775,7 @@
     "ActualChannelID": "1260000012",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057084/6569043a1d874fb49fc2cf2f273fe097/index.mpd",
-    "license_key": "4470fcacb9c11f15bd266eb5688e550d:e7e4bca28c0ee3a6868c3c5fa6b8805a,b9cfd4cc23f7dc4ed7af822258ab0054:ff34a0af96f3561d66fa977b47295739,1dd2d0a48be14cc3a9666d861dd60000:24e889ab81444af0bceb8f8b9a530b18",
+    "license_key": "1dd2d0a48be14cc3a9666d861dd60000:24e889ab81444af0bceb8f8b9a530b18",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7420/567420-h",
     "group": "Entertainment"
   },
@@ -785,7 +785,7 @@
     "ActualChannelID": "1260000014",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd",
-    "license_key": "94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e,75112e9913d730f83f5fefc1b49aa39c:747709e85efa9cd457d5c5796af57d43,6de4d14de0dbdb4a1d426ef0ec303803:5742513cfb5cfe6455f30022212eb864",
+    "license_key": "94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7419/567419-h",
     "group": "Entertainment"
   },
@@ -795,7 +795,7 @@
     "ActualChannelID": "1260000016",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057087/136d113eec07474e8836d7dc3dd0533b/index.mpd",
-    "license_key": "b13dd22b45644e798457508fcdf70000:2c965c36ef5242f68a878952f993a591,afd74816f9b627f2956371cb1835e0a3:0a5d67eedcfa401b48a2f14188e19f1b,4cef7509395e142af6dddc83e01a0312:e93548a24a8a99cffc03a736263f57d2",
+    "license_key": "b13dd22b45644e798457508fcdf70000:2c965c36ef5242f68a878952f993a591",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7418/567418-h",
     "group": "Entertainment"
   },
@@ -805,7 +805,7 @@
     "ActualChannelID": "1260000017",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057045/a73567ab8abd4680bc8206dd0c625cb0/index.mpd",
-    "license_key": "17a6e6ef02f74d9bbce4640371d40000:7a89315d2ec84875901dce2d3044556c,590218cb933b4531b4418414837f5dff:4f96bc14ec6cac3cc01cad56a05dfd01,77eec11a056c752c56b5346f819a3632:ac3d2b2eb27c8abff91941d4ea491b6b",
+    "license_key": "17a6e6ef02f74d9bbce4640371d40000:7a89315d2ec84875901dce2d3044556c",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7415/567415-h",
     "group": "Entertainment"
   },
@@ -815,7 +815,7 @@
     "ActualChannelID": "1260000018",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd",
-    "license_key": "652811d06b3545a3a1f20c1b03700000:d3db194166ee44b3b5c9c719aa9cdd63,26966c71c27a62db4d2b9395c2c4e8e4:f615f7451ab5d369c01947f6c5b317a5,a8c371fb40889d7cf1931196e15151a0:0410b5d4f1d57792793987381408de22",
+    "license_key": "652811d06b3545a3a1f20c1b03700000:d3db194166ee44b3b5c9c719aa9cdd63",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7409/567409-h",
     "group": "Entertainment"
   },
@@ -825,7 +825,7 @@
     "ActualChannelID": "1260000019",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057033/9680ef02a23e4d05a7d6afab10805ec4/index.mpd",
-    "license_key": "a314ebfe2c2b3ca0160609583f527f3e:ac83e693d69ad9d55d4942de603acac7,ab4cba34a7084eddbd6edf6a16460000:fd1cb8f19b2e42838d4ace714427ec76,2aafc09bb4d2a79fe5399f907f6e814c:fe6f65467bd4805bbf721a8ea175d0aa",
+    "license_key": "ab4cba34a7084eddbd6edf6a16460000:fd1cb8f19b2e42838d4ace714427ec76",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7408/567408-h",
     "group": "Movies"
   },
@@ -835,7 +835,7 @@
     "ActualChannelID": "1260000020",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057078/6a9d9dbd5cd84dd3ba89856288c589b3/index.mpd",
-    "license_key": "3281ef39c055b023ae6b730241f22081:98f67b954feb8fc7ec6e3587822eb0e2,4f9b0d8e05433453390af7dc24418b37:dcb9186da625d418259fdfcc518fa3e2,88f55cce9ba94df6b009f2433ef90000:6f33ae9e6fa24f95b82e538563b1cbaf",
+    "license_key": "88f55cce9ba94df6b009f2433ef90000:6f33ae9e6fa24f95b82e538563b1cbaf",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7407/567407-h",
     "group": "Entertainment"
   },
@@ -845,7 +845,7 @@
     "ActualChannelID": "1260000024",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540065794/e2408fbafb9d4a5ab23775b69e5737d7/index.mpd",
-    "license_key": "dab7e7be8ae51ded59d13cbb8b832df4:7930d4292fac302c2455e04f64f6af9c,2286d9c2a62af4ec843dd7cfad2b6de2:e4cd80f4901eaf3e439a91907e01c9c5,2effd2e98f95492cb7418857bf610000:f0e42f1c91fb4b59bf6684cb4478d82e",
+    "license_key": "2effd2e98f95492cb7418857bf610000:f0e42f1c91fb4b59bf6684cb4478d82e",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7437/567437-h",
     "group": "Sports"
   },
@@ -855,7 +855,7 @@
     "ActualChannelID": "1260000025",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b0aaf/index.mpd",
-    "license_key": "81872faa1d6b45fa9045cdeb2e310000:9b88168e61274587a471962c46b94675,7e67b990bc7513088e7cc5b9801d13da:e1282cac42d6efd400d91bf326f9f236,ba7f9a92281318f6d2aa966f2e900043:4cfc99203e54bbe68a931cff8ec5c97e",
+    "license_key": "81872faa1d6b45fa9045cdeb2e310000:9b88168e61274587a471962c46b94675",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7433/567433-h",
     "group": "Sports"
   },
@@ -865,7 +865,7 @@
     "ActualChannelID": "1260000031",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057051/aa1fac3acfc244b4bbed73575a4a42da/index.mpd",
-    "license_key": "a8eb92afa48ba6275a4779f81ea0a8f2:94dfeb650dcd1c88bac2d35c9316020e,4271050207424ba8b3e65c602d7e0000:8fdd910f634b40fdb5bfde551e08fd6c,577c2bdcf5da2480e9d0ffbae64b9569:7b367b90efb276254b58e9e950d337d7",
+    "license_key": "4271050207424ba8b3e65c602d7e0000:8fdd910f634b40fdb5bfde551e08fd6c",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7406/567406-h",
     "group": "Entertainment"
   },
@@ -875,7 +875,7 @@
     "ActualChannelID": "1260000033",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a12db8/index.mpd",
-    "license_key": "b4e2be8bc2a16cdb843f366900b3ed61:22c532bac509d2e21da437c5f15a8cab,9dacc80134404c34ba184022c28d0000:982183fb4d9449c995859b7cff512092,6ed7ae9351b04dd1569beb0057a044c9:f6bc35a9f8692d7ae84f56911bf066a4",
+    "license_key": "9dacc80134404c34ba184022c28d0000:982183fb4d9449c995859b7cff512092",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7432/567432-h",
     "group": "Sports"
   },
@@ -885,7 +885,7 @@
     "ActualChannelID": "1260000034",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540065791/8bb5cd7a8e274186977473a6771d9352/index.mpd",
-    "license_key": "2fc1adc86ae411171762cb35db016f5d:07fe0ef0933ddfbdaefbf6bf9b348dba,1f64a24b3950468497390155c4880000:68f788aced6c4ecb89108f22fe9ee087,1952514188e98df9bb14f2452e691514:c0749b5aae83a422e4e8bfca68fd8421",
+    "license_key": "1f64a24b3950468497390155c4880000:68f788aced6c4ecb89108f22fe9ee087",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7435/567435-h",
     "group": "Sports"
   },
@@ -895,7 +895,7 @@
     "ActualChannelID": "1260000035",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
-    "license_key": "4d58eae0879d0d94a5b946d16ae2c650:5b200834003b9fb8a022ed3a3ecec92b,75476547a10a7c9bebd67434026d252d:b200d4f62168f6848179a2624d14981f,b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
+    "license_key": "b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7430/567430-h",
     "group": "Sports"
   },
@@ -905,7 +905,7 @@
     "ActualChannelID": "1260000039",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd",
-    "license_key": "d99b07afe9e45f08c03319d26ce67d31:17021e344ec94acaf216a72e7554284e,a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e,6258fc4590c267e5b43656e95d8a8f55:be71621322c1e3dc8a24cccf26ec05f5",
+    "license_key": "a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7404/567404-h",
     "group": "Movies"
   },
@@ -915,7 +915,7 @@
     "ActualChannelID": "1260000040",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057030/0bbcb34798fd454a81c3502fb652911e/index.mpd",
-    "license_key": "c3c8fd55071348e9992be759ceab0000:b894ad9ee2ad483fb2a5b71db0434bfc,4bc869f0fd6f570dd627ebc3b4676e8b:5e3a19259385685f9ba280072d502bdd,21624d709b285ce5df95a19271cd77c3:c0cabe505c281936482ae776b1c20a17",
+    "license_key": "c3c8fd55071348e9992be759ceab0000:b894ad9ee2ad483fb2a5b71db0434bfc",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7403/567403-h",
     "group": "Movies"
   },
@@ -925,7 +925,7 @@
     "ActualChannelID": "1260000042",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp1/gec-india-1540057039/96454b89b9cd49df822108b6975a1a60/index.mpd",
-    "license_key": "53e552bf422a4feeb017e38ba43e0000:9cf91549836b4ce98e9d8137591dd38e,a6da7ced0a7400dc9b2ed2e38bf9fb9b:7dce5a561fec36580562447686d7c7e8,55b30d579fc3d307eb7bd3b879806d11:34de773dcca3a2dc58e4fbbb68a83371",
+    "license_key": "53e552bf422a4feeb017e38ba43e0000:9cf91549836b4ce98e9d8137591dd38e",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7400/567400-h",
     "group": "Movies"
   },
@@ -935,7 +935,7 @@
     "ActualChannelID": "1260000043",
     "ContentPartnerName": "jiohotstar",
     "mpd": "https://livetv.hotstar.com/mp2/gec-india-1540057081/5c13f17d142c4963a1c7bd54fcd421d5/index.mpd",
-    "license_key": "4274d55ece2aae9324f9bb07ebb1abb5:92cf19fe13df141829e24c607845c8d7,ffcedf61e9544d1da7db98277a290000:cea7c92c93f04c6daaf31e2fda5e6809,0d1d4b71bd8e2fa6d1a3cf2b3a278b9c:8d8783ace62d9c2d3cdd811c24d6cb4e",
+    "license_key": "ffcedf61e9544d1da7db98277a290000:cea7c92c93f04c6daaf31e2fda5e6809",
     "logo": "https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7399/567399-h",
     "group": "Movies"
   }
